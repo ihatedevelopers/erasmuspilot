@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "since": "2026-07-23",
- "emails": 73128,
+ "emails": 73130,
  "businesses": 63667,
- "replies": 3509,
- "positive": 722,
- "reply_rate": 0.048,
- "positive_rate": 0.0099,
+ "replies": 3535,
+ "positive": 746,
+ "reply_rate": 0.0483,
+ "positive_rate": 0.0102,
  "countries": 27
 }
